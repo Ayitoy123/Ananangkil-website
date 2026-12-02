@@ -1,204 +1,223 @@
+/* ==========================================
+   Campus Organization Hub - css/styles.css
+   Earthy green theme from the proposal
+   ========================================== */
+
+/* 1. COLORS (change them here and the whole page updates) */
+:root {
+  --forest: #14532d;   /* primary */
+  --emerald: #16a34a;  /* secondary */
+  --mint: #f0fdf4;     /* background */
+  --sage: #86efac;     /* accent */
+  --lime: #84cc16;     /* call-to-action */
+  --text: #1f2937;
+}
+
+/* 2. BASICS */
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;  
-    font-family: "Inter", sans-serif;
-    background-color: #F0FDF4;
-    color: #1F2937;
-    line-height: 1.6;
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background-color: var(--mint);
+  color: var(--text);
+  line-height: 1.6;
 }
 
 h1, h2, h3 {
-    font-family: "Poppins", sans-serif;
-    color: #14532D;
-    line-height: 1.2;
+  font-family: "Plus Jakarta Sans", Poppins, Arial, sans-serif;
+  color: var(--forest);
+  margin-top: 0;
 }
 
-a {
-    color: #16A34A;
+h2 {
+  font-size: 30px;
 }
 
-/* ---------- Header and navigation ---------- */
+/* 3. HEADER AND NAVIGATION */
 header {
-    background-color: #14532D;
-    padding: 15px 30px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 30px;
+  background-color: white;
+  border-bottom: 3px solid var(--sage);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  border-radius: 12px 0 12px 0;      /* leaf-shaped corners */
+  object-fit: cover;
 }
 
 .brand-name {
-    font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    font-size: 1.3rem;
-    color: #F0FDF4;
+  font-family: "Plus Jakarta Sans", Poppins, Arial, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--forest);
 }
 
 nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 5px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 nav a {
-    display: block;
-    padding: 8px 14px;
-    color: #F0FDF4;
-    text-decoration: none;
-    border-radius: 20px;
+  display: block;
+  padding: 8px 14px;
+  color: var(--forest);
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 20px;
 }
 
 nav a:hover {
-    background-color: #86EFAC;
-    color: #14532D;
+  background-color: var(--sage);
 }
 
-
-section {
-    padding: 50px 30px;
-    display: block;
-    padding: 8px 14px;
-    text-decoration: none;
-    border-radius: 20px;
-    margin-bottom: 20px;
-    max-width: 1000px;
-    margin-left: auto;
-    margin-right: auto;
-}
-section a:hover{
-     background-color: #86EFAC;
-    color: #14532D;
-}
-
-
-
-
-/* Hero */
+/* 4. HERO (big green banner) */
 #hero {
-    background-color: #86EFAC;
-    text-align: center;
-    margin-top: 30px;
-    border-radius: 16px;
-    padding: 70px 30px;
+  /* picture of leaves on top of the green gradient */
+  background: url("../images/hero-leaves.svg") center / cover no-repeat,
+              linear-gradient(135deg, var(--forest), var(--emerald));
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
 }
 
 #hero h1 {
-    font-size: 2.4rem;
-    margin: 0 0 15px 0;
-    color: #14532D;
+  color: white;
+  font-size: 44px;
+  max-width: 750px;
+  margin: 0 auto 15px;
 }
 
 .tagline {
-    font-size: 1.15rem;
-    max-width: 600px;
-    margin: 0 auto 30px auto;
-    color: #130101;
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 25px;
 }
 
-/* Call-to-action button */
+/* 5. BUTTON */
 .btn {
-    display: inline-block;
-    background-color: #84CC16;
-    color: #14532D;
-    font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    text-decoration: none;
-    padding: 14px 32px;
-    border-radius: 30px;
-    box-shadow: 0 4px 8px rgba(20, 83, 45, 0.3);
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: var(--lime);
+  color: var(--forest);
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 10px;
 }
 
 .btn:hover {
-    background-color: #16A34A;
-    color: #FFFFFF;
+  background-color: #a3e635;
 }
 
-/* About */
-#about h2,
-#highlights h2 {
-    font-size: 1.8rem;
-    margin-top: 0;
-    color: #130101;
+/* 6. SECTIONS */
+#about,
+#highlights {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+#about {
+  text-align: center;
+}
+
+#about p {
+  max-width: 700px;
+  margin: 0 auto 12px;
 }
 
 .section-intro {
-    margin-bottom: 30px;
+  margin-bottom: 25px;
 }
 
-/* Highlights cards */
+/* 7. CARDS */
 .cards {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
 }
 
 .card {
-    background-color: #130101;
-    padding: 25px;
-    border-radius: 12px;
-    border-top: 5px solid #16A34A;
-    box-shadow: 0 4px 10px rgba(20, 83, 45, 0.15);
-    flex: 1 1 280px;
+  background-color: white;
+  padding: 22px;
+  border-radius: 12px;
+  border-top: 5px solid var(--lime);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
 
-.card h3 {
-    font-size: 1.15rem;
-    margin: 12px 0 8px 0;
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.2s;
 }
 
-.card p {
-    margin: 0;
-}
-
+/* Leaf-shaped badge tag */
 .badge {
-    background-color: #84CC16;
-    color: #14532D;
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 4px 12px;
-    border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 12px;
+  background-color: var(--sage);
+  color: var(--forest);
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 12px 0 12px 0;
 }
 
-/* ---------- Footer ---------- */
+/* Pictures */
+.about-img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 0 auto 25px;
+  border-radius: 24px 0 24px 0;       /* leaf-shaped corners */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* 8. FOOTER */
 footer {
-    background-color: #14532D;
-    color: #F0FDF4;
-    text-align: center;
-    padding: 30px;
-    margin-top: 40px;
+  background-color: var(--forest);
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
 }
 
 footer p {
-    margin: 5px 0;
+  margin: 4px 0;
 }
 
-/* ---------- Narrow screens ---------- */
+/* 9. PHONES */
 @media (max-width: 600px) {
-    header {
-        justify-content: center;
-        text-align: center;
-    }
+  header {
+    justify-content: center;
+    text-align: center;
+  }
 
-    #hero h1 {
-        font-size: 1.8rem;
-    }
-
-    section {
-        padding: 30px 20px;
-    }
+  #hero h1 {
+    font-size: 32px;
+  }
 }
