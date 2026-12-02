@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Support | Campus Organization Hub</title>
+    <meta name="description" content="Contact Student Affairs or send a membership inquiry to a campus organization.">
+    <link rel="icon" type="image/svg+xml" href="images/logoni.svg">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logoni.png" alt="Campus Organization Hub logo" width="60" height="60">
+            <span class="brand-name">Campus Organization Hub</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#highlights">Organizations</a></li>
+                <li><a href="organization.html">Organization Details Page</a></li>
+                <li><a href="perks.html">Perks &amp; Benefits</a></li>
+                <li><a href="contact.html" aria-current="page">Contact &amp; Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-head"><h1>Contact &amp; Support</h1>
+        <p>Questions about joining or registering your own organization? Reach the Student Affairs Office.</p></section>
+        <section class="content two-col">
+            <div>
+                <h2>Student Affairs Office</h2>
+                <p>Email: <a href="mailto:hub@campus.example.edu">hub@campus.example.edu</a><br>Phone: (000) 123-4567<br>Main Campus, Central Mindanao University</p>
+            </div>
+            <div id="join">
+                <h2>Join Interest Form</h2>
+                <form id="join-form" novalidate>
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                    <label for="org">Organization</label>
+                    <select id="org" name="org" required><option value="">Select an organization</option><option>Green Guardians</option><option>Code Circle</option><option>Scholars' Guild</option><option>Kultura Collective</option><option>Varsity Hawks</option><option>Voices for Change</option></select>
+                    <label for="msg">Message (optional)</label>
+                    <textarea id="msg" name="msg" rows="4"></textarea>
+                    <p id="form-error" class="form-error" role="alert" hidden></p>
+                    <button type="submit" class="btn">Send inquiry</button>
+                </form>
+                <p id="form-ok" class="form-ok" role="status" hidden></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Campus Organization Hub</strong></p>
+        <p>Email: hub@campus.example.edu | Phone: (000) 123-4567</p>
+        <p>Student Affairs Office, Main Campus, Central Mindanao University</p>
+        <p>&copy; 2026 Campus Organization Hub. Developed by Marc Lawrence A. Ananangkil.</p>
+    </footer>
+<script>
+(function () {
+  var f = document.getElementById('join-form'), err = document.getElementById('form-error'), ok = document.getElementById('form-ok');
+  var q = new URLSearchParams(location.search).get('org');
+  if (q) { var s = document.getElementById('org'); for (var i = 0; i < s.options.length; i++) if (s.options[i].text === q) s.selectedIndex = i; }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = f.name.value.trim(), email = f.email.value.trim(), org = f.org.value;
+    var msg = !name ? 'Please enter your full name.' : !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? 'Please enter a valid email address.' : !org ? 'Please choose an organization.' : '';
+    if (msg) { err.textContent = msg; err.hidden = false; ok.hidden = true; return; }
+    err.hidden = true;
+   
+    ok.textContent = 'Thanks, ' + name + '. Your inquiry to ' + org + ' is recorded.';
+    ok.hidden = false; f.reset();
+  });
+})();
+</script>
+</body>
+</html>

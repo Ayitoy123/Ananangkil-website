@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus Organization Hub</title>
+    <meta name="description" content="Discover student organizations at Central Mindanao University, see membership perks, and send a join inquiry.">
+    <link rel="icon" type="image/svg+xml" href="images/logoni.svg">
 
     <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -18,11 +20,11 @@
 
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="#highlights">Organizations</a></li>
-                <li><a href="#">Organization Details Page</a></li>
-                <li><a href="#">Perks & Benefits</a></li>
-                <li><a href="#">Contact & Support</a></li>
+                <li><a href="organization.html">Organization Details Page</a></li>
+                <li><a href="perks.html">Perks &amp; Benefits</a></li>
+                <li><a href="contact.html">Contact &amp; Support</a></li>
             </ul>
         </nav>
     </header>
@@ -33,12 +35,13 @@
         <section id="hero">
             <h1>Find Your Green Community on Campus</h1>
             <p class="tagline">One place to discover every student organization, see what perks you get, and join in just a few clicks.</p>
-            <a href="#highlights" class="btn">Explore Organizations</a>
+            <a href="organization.html" class="btn">Explore Organizations</a>
         </section>
 
        
         <section id="about">
             <h2>About Us</h2>
+            <img class="about-img" src="images/about.jpg" alt="Illustration of students gathering in front of a campus building" width="600" height="340">
             <p>
                 Welcome to the Campus Organization Hub! We are dedicated to connecting students
                 with the wide range of organizations available on campus.
@@ -56,32 +59,37 @@
 
             <div class="cards">
                 <article class="card">
+                    <img class="card-icon" src="images/icon-directory.svg" alt="" width="56" height="56">
                     <span class="badge">Directory</span>
-                    <h3>Filterable Organization Directory</h3>
+                    <h3><a class="card-link" href="organization.html">Filterable Organization Directory</a></h3>
                     <p>Search and filter groups by category: Academic, Environmental, Cultural, Sports, Advocacy, or Technology.</p>
                 </article>
 
                 <article class="card">
+                    <img class="card-icon" src="images/icon-profile.svg" alt="" width="56" height="56">
                     <span class="badge">Profiles</span>
-                    <h3>Organization Detail Pages</h3>
+                    <h3><a class="card-link" href="organization.html#details">Organization Detail Pages</a></h3>
                     <p>See each group's mission, officers, upcoming events, and membership perks before you join.</p>
                 </article>
 
                 <article class="card">
+                    <img class="card-icon" src="images/icon-perks.svg" alt="" width="56" height="56">
                     <span class="badge">Perks</span>
-                    <h3>&quot;Why Join?&quot; Perks Showcase</h3>
+                    <h3><a class="card-link" href="perks.html">&quot;Why Join?&quot; Perks Showcase</a></h3>
                     <p>Discover certificates, skill workshops, networking chances, and sustainability projects.</p>
                 </article>
 
                 <article class="card">
+                    <img class="card-icon" src="images/icon-apply.svg" alt="" width="56" height="56">
                     <span class="badge">Apply</span>
-                    <h3>Join Interest Form</h3>
+                    <h3><a class="card-link" href="contact.html#join">Join Interest Form</a></h3>
                     <p>Send a membership inquiry to any organization with one simple form.</p>
                 </article>
 
                 <article class="card">
+                    <img class="card-icon" src="images/icon-calendar.svg" alt="" width="56" height="56">
                     <span class="badge">Calendar</span>
-                    <h3>Event &amp; Deadline Calendar</h3>
+                    <h3><a class="card-link" href="organization.html#events">Event &amp; Deadline Calendar</a></h3>
                     <p>Never miss a recruitment drive, general assembly, or campus-wide event again.</p>
                 </article>
             </div>
@@ -93,8 +101,8 @@
     <footer>
         <p><strong>Campus Organization Hub</strong></p>
         <p>Email: hub@campus.example.edu | Phone: (000) 123-4567</p>
-        <p>Student Affairs Office, Main Campus, Central Mindnao University</p>
-        <p>&copy; 2026 Campus Organization Hub. Developed by Marc Lawrence A. Ananangkil (Gwapo).</p>
+        <p>Student Affairs Office, Main Campus, Central Mindanao University</p>
+        <p>&copy; 2026 Campus Organization Hub. Developed by Marc Lawrence A. Ananangkil.</p>
     </footer>
 
 </body>

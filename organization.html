@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organization Directory | Campus Organization Hub</title>
+    <meta name="description" content="Browse student organizations by category, with officers, upcoming events and join links.">
+    <link rel="icon" type="image/svg+xml" href="images/logoni.svg">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logoni.png" alt="Campus Organization Hub logo" width="60" height="60">
+            <span class="brand-name">Campus Organization Hub</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#highlights">Organizations</a></li>
+                <li><a href="organization.html" aria-current="page">Organization Details Page</a></li>
+                <li><a href="perks.html">Perks &amp; Benefits</a></li>
+                <li><a href="contact.html">Contact &amp; Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-head"><h1>Organization Directory</h1>
+        <p>Filter by category, then open an organization to see its officers, events and how to join. The organizations listed are sample entries.</p></section>
+
+        <section id="details" class="content">
+            <div class="filters" role="group" aria-label="Filter by category"><button type="button" class="filter-btn is-active" data-cat="All" aria-pressed="true">All</button><button type="button" class="filter-btn" data-cat="Academic" aria-pressed="false">Academic</button><button type="button" class="filter-btn" data-cat="Environmental" aria-pressed="false">Environmental</button><button type="button" class="filter-btn" data-cat="Cultural" aria-pressed="false">Cultural</button><button type="button" class="filter-btn" data-cat="Sports" aria-pressed="false">Sports</button><button type="button" class="filter-btn" data-cat="Advocacy" aria-pressed="false">Advocacy</button><button type="button" class="filter-btn" data-cat="Technology" aria-pressed="false">Technology</button></div>
+            <p id="count" class="section-intro" aria-live="polite"></p>
+            <div class="cards">
+                <article class="card org" data-cat="Environmental">
+                    <span class="badge">Environmental</span>
+                    <h3>Green Guardians</h3>
+                    <p>Tree planting, clean-up drives and campus recycling projects.</p>
+                    <p class="meta"><strong>President:</strong> Maria Santos</p>
+                    <p class="meta"><strong>Next event:</strong> Sat, Dec 6 - Campus Clean-up</p>
+                    <a class="btn-small" href="contact.html?org=Green+Guardians#join">Send join inquiry</a>
+                </article>
+                <article class="card org" data-cat="Technology">
+                    <span class="badge">Technology</span>
+                    <h3>Code Circle</h3>
+                    <p>Weekly coding sessions, hackathons and web dev workshops.</p>
+                    <p class="meta"><strong>President:</strong> Paolo Reyes</p>
+                    <p class="meta"><strong>Next event:</strong> Wed, Dec 10 - Intro to Git</p>
+                    <a class="btn-small" href="contact.html?org=Code+Circle#join">Send join inquiry</a>
+                </article>
+                <article class="card org" data-cat="Academic">
+                    <span class="badge">Academic</span>
+                    <h3>Scholars' Guild</h3>
+                    <p>Peer tutoring, research forums and review sessions.</p>
+                    <p class="meta"><strong>President:</strong> Ana Lim</p>
+                    <p class="meta"><strong>Next event:</strong> Mon, Dec 8 - Study Jam</p>
+                    <a class="btn-small" href="contact.html?org=Scholars%27+Guild#join">Send join inquiry</a>
+                </article>
+                <article class="card org" data-cat="Cultural">
+                    <span class="badge">Cultural</span>
+                    <h3>Kultura Collective</h3>
+                    <p>Traditional dance, music and heritage festival showcases.</p>
+                    <p class="meta"><strong>President:</strong> Jun Dela Cruz</p>
+                    <p class="meta"><strong>Next event:</strong> Fri, Dec 12 - Heritage Night</p>
+                    <a class="btn-small" href="contact.html?org=Kultura+Collective#join">Send join inquiry</a>
+                </article>
+                <article class="card org" data-cat="Sports">
+                    <span class="badge">Sports</span>
+                    <h3>Varsity Hawks</h3>
+                    <p>Intramurals, fitness clinics and inter-campus tournaments.</p>
+                    <p class="meta"><strong>President:</strong> Leah Ramos</p>
+                    <p class="meta"><strong>Next event:</strong> Sun, Dec 14 - Fun Run</p>
+                    <a class="btn-small" href="contact.html?org=Varsity+Hawks#join">Send join inquiry</a>
+                </article>
+                <article class="card org" data-cat="Advocacy">
+                    <span class="badge">Advocacy</span>
+                    <h3>Voices for Change</h3>
+                    <p>Student rights, mental health awareness and community outreach.</p>
+                    <p class="meta"><strong>President:</strong> Carlo Mendoza</p>
+                    <p class="meta"><strong>Next event:</strong> Thu, Dec 11 - Open Forum</p>
+                    <a class="btn-small" href="contact.html?org=Voices+for+Change#join">Send join inquiry</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="events" class="content">
+            <h2>Event &amp; Deadline Calendar</h2>
+            <ul class="events"><li><span class="ev-name">Green Guardians</span><span class="ev-when">Sat, Dec 6 - Campus Clean-up</span></li><li><span class="ev-name">Code Circle</span><span class="ev-when">Wed, Dec 10 - Intro to Git</span></li><li><span class="ev-name">Scholars' Guild</span><span class="ev-when">Mon, Dec 8 - Study Jam</span></li><li><span class="ev-name">Kultura Collective</span><span class="ev-when">Fri, Dec 12 - Heritage Night</span></li><li><span class="ev-name">Varsity Hawks</span><span class="ev-when">Sun, Dec 14 - Fun Run</span></li><li><span class="ev-name">Voices for Change</span><span class="ev-when">Thu, Dec 11 - Open Forum</span></li></ul>
+            <p class="meta">Dates are sample entries.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Campus Organization Hub</strong></p>
+        <p>Email: hub@campus.example.edu | Phone: (000) 123-4567</p>
+        <p>Student Affairs Office, Main Campus, Central Mindanao University</p>
+        <p>&copy; 2026 Campus Organization Hub. Developed by Marc Lawrence A. Ananangkil.</p>
+    </footer>
+<script>
+(function () {
+  var btns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.org');
+  var count = document.getElementById('count');
+  function apply(cat) {
+    var n = 0;
+    cards.forEach(function (c) {
+      var show = cat === 'All' || c.dataset.cat === cat;
+      c.hidden = !show; if (show) n++;
+    });
+    btns.forEach(function (b) {
+      var on = b.dataset.cat === cat;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on);
+    });
+    count.textContent = 'Showing ' + n + ' organization' + (n === 1 ? '' : 's') + (cat === 'All' ? '' : ' in ' + cat) + '.';
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.cat); }); });
+  apply('All');
+})();
+</script>
+</body>
+</html>
